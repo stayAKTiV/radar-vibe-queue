@@ -1,6 +1,6 @@
 # RADAR VIBE QUEUE
 
-A public, platform-neutral prompt queue for RADAR social intelligence, agent architecture, software engineering, debugging, market research, and product study. The repository contains **12 importable skills**, **14 focused queue prompts**, and the shared routing and safety instructions.
+A public, platform-neutral prompt queue for RADAR social intelligence, agent architecture, software engineering, debugging, market research, and product study. The repository contains **13 importable skills**, **14 focused queue prompts**, and the shared routing and safety instructions.
 
 - Repository: <https://github.com/remRADAR/radar-vibe-queue>
 - Default branch: `main`
@@ -18,6 +18,7 @@ Use the GitHub skill-import workflow and enter the repository and **path relativ
 | Add agent architecture | `remRADAR/radar-vibe-queue` | `skills/universal-agent-architect` |
 | Add application engineering | `remRADAR/radar-vibe-queue` | `skills/application-engineering` |
 | Add web development | `remRADAR/radar-vibe-queue` | `skills/web-development` |
+| Add immersive image animation | `remRADAR/radar-vibe-queue` | `skills/immersive-image-animation` |
 | Add Lovable / vibecode | `remRADAR/radar-vibe-queue` | `skills/lovable-vibecode` |
 | Add debugging / incident response | `remRADAR/radar-vibe-queue` | `skills/debug-incident` |
 | Add market intelligence | `remRADAR/radar-vibe-queue` | `skills/market-intelligence` |
@@ -25,7 +26,7 @@ Use the GitHub skill-import workflow and enter the repository and **path relativ
 | Add authorized product study | `remRADAR/radar-vibe-queue` | `skills/authorized-product-study` |
 | Add cross-agent continuation / handoff | `remRADAR/radar-vibe-queue` | `skills/agent-continuation` |
 
-The repository is public, so no GitHub sign-in should be needed just to read it. For the most reliable skill import, select one directory above; each contains a `SKILL.md`. Use the Frontier Router as the first-pass entry point: it checks task and project context, then identifies the relevant primary and supporting skills. Importing it does not install the other ten specialist skills; import the specialists you want available as separate skills.
+The repository is public, so no GitHub sign-in should be needed just to read it. For the most reliable skill import, select one directory above; each contains a `SKILL.md`. Use the Frontier Router as the first-pass entry point: it checks task and project context, then identifies the relevant primary and supporting skills. Importing it does not install the other specialist skills; import the specialists you want available as separate skills.
 
 If the importer accepts a full folder URL instead of separate fields, use a link such as <https://github.com/remRADAR/radar-vibe-queue/tree/main/skills/radar-meta>. If it supports importing the repository root, the root [`SKILL.md`](SKILL.md) is the Frontier Router entry point. The RADAR VIBE QUEUE skill is a narrower sub-router for this repository’s workflow pack. The `skills/radar-meta` directory includes its supporting `references/` files.
 
