@@ -1,6 +1,6 @@
 # RADAR VIBE QUEUE
 
-A public, platform-neutral prompt queue for RADAR social intelligence, agent architecture, software engineering, debugging, market research, and product study. The repository contains **12 importable skills**, **14 focused queue prompts**, and the shared routing and safety instructions.
+A public, platform-neutral prompt queue for RADAR social intelligence, agent architecture, software engineering, debugging, market research, design talent, and product study. The repository contains **13 importable skills**, **15 focused queue prompts**, and the shared routing and safety instructions.
 
 - Repository: <https://github.com/remRADAR/radar-vibe-queue>
 - Default branch: `main`
@@ -14,6 +14,7 @@ Use the GitHub skill-import workflow and enter the repository and **path relativ
 |---|---|---|
 | Add the Frontier Router (master skill router) | `remRADAR/radar-vibe-queue` | `skills/frontier-router` |
 | Add the RADAR VIBE QUEUE sub-router | `remRADAR/radar-vibe-queue` | `skills/radar-vibe-queue` |
+| Add RADAR 2D animation design talent | `remRADAR/radar-vibe-queue` | `skills/radar-2d-animation-design` |
 | Add RADARMeta social intelligence | `remRADAR/radar-vibe-queue` | `skills/radar-meta` |
 | Add agent architecture | `remRADAR/radar-vibe-queue` | `skills/universal-agent-architect` |
 | Add application engineering | `remRADAR/radar-vibe-queue` | `skills/application-engineering` |
@@ -59,6 +60,7 @@ Or download the repository archive: <https://github.com/remRADAR/radar-vibe-queu
 | Workflow | Prompt file | Matching skill |
 |---|---|---|
 | General first-pass skill router | [`queues/00-router.md`](queues/00-router.md) | [`skills/frontier-router`](skills/frontier-router) |
+| RADAR 2D animation design talent | [`queues/radar-2d-animation-design.md`](queues/radar-2d-animation-design.md) | [`skills/radar-2d-animation-design`](skills/radar-2d-animation-design) |
 | RADARMeta social intelligence | [`queues/radarmeta-social-intelligence.md`](queues/radarmeta-social-intelligence.md) | [`skills/radar-meta`](skills/radar-meta) |
 | RADARMeta monitoring cycle | [`queues/radarmeta-monitoring-cycle.md`](queues/radarmeta-monitoring-cycle.md) | [`skills/radar-meta`](skills/radar-meta) |
 | RADARMeta following hygiene | [`queues/radarmeta-following-hygiene.md`](queues/radarmeta-following-hygiene.md) | [`skills/radar-meta`](skills/radar-meta) |

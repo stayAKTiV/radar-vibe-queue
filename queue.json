@@ -1,11 +1,25 @@
 {
   "name": "RADAR VIBE QUEUE",
-  "version": "1.4.0",
-  "description": "Portable prompt queue with 14 focused workflows and 12 importable skills for RADAR social intelligence, agent handoffs, AI builders, engineering, finance research, and authorized product study.",
+  "version": "1.5.0",
+  "description": "Portable prompt queue with 15 focused workflows and 13 importable skills for RADAR social intelligence, agent handoffs, AI builders, engineering, design talent, finance research, and authorized product study.",
   "entrypoint": "SKILL.md",
   "router": "queues/00-router.md",
   "root_skill": "skills/frontier-router/SKILL.md",
   "modules": [
+    {
+      "id": "radar-2d-animation-design",
+      "file": "queues/radar-2d-animation-design.md",
+      "skill": "skills/radar-2d-animation-design/SKILL.md",
+      "triggers": [
+        "2D animation",
+        "character design",
+        "storyboard",
+        "animation prompt",
+        "visual development",
+        "motion direction",
+        "graphic horror animation"
+      ]
+    },
     {
       "id": "radarmeta-social-intelligence",
       "file": "queues/radarmeta-social-intelligence.md",
@@ -170,6 +184,7 @@
   "skills": [
     "skills/frontier-router/SKILL.md",
     "skills/radar-vibe-queue/SKILL.md",
+    "skills/radar-2d-animation-design/SKILL.md",
     "skills/radar-meta/SKILL.md",
     "skills/universal-agent-architect/SKILL.md",
     "skills/application-engineering/SKILL.md",
