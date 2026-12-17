@@ -13,6 +13,7 @@ Use the GitHub skill-import workflow and enter the repository and **path relativ
 | Import goal | Repository | Path |
 |---|---|---|
 | Add the Frontier Router (master skill router) | `remRADAR/radar-vibe-queue` | `skills/frontier-router` |
+| Add Agentopedia specialist discovery | `remRADAR/radar-vibe-queue` | `skills/agentopedia` |
 | Add the RADAR VIBE QUEUE sub-router | `remRADAR/radar-vibe-queue` | `skills/radar-vibe-queue` |
 | Add RADARMeta social intelligence | `remRADAR/radar-vibe-queue` | `skills/radar-meta` |
 | Add agent architecture | `remRADAR/radar-vibe-queue` | `skills/universal-agent-architect` |
@@ -26,7 +27,7 @@ Use the GitHub skill-import workflow and enter the repository and **path relativ
 | Add authorized product study | `remRADAR/radar-vibe-queue` | `skills/authorized-product-study` |
 | Add cross-agent continuation / handoff | `remRADAR/radar-vibe-queue` | `skills/agent-continuation` |
 
-The repository is public, so no GitHub sign-in should be needed just to read it. For the most reliable skill import, select one directory above; each contains a `SKILL.md`. Use the Frontier Router as the first-pass entry point: it checks task and project context, then identifies the relevant primary and supporting skills. Importing it does not install the other specialist skills; import the specialists you want available as separate skills.
+The repository is public, so no GitHub sign-in should be needed just to read it. For the most reliable skill import, select one directory above; each contains a `SKILL.md`. Use the Frontier Router as the first-pass entry point: it checks task and project context, then identifies the relevant primary and supporting skills. Importing it does not install the other specialist skills; import the specialists you want available as separate skills. For specialist discovery or team composition, import `skills/agentopedia`; its registries are capability metadata and do not grant permissions.
 
 If the importer accepts a full folder URL instead of separate fields, use a link such as <https://github.com/remRADAR/radar-vibe-queue/tree/main/skills/radar-meta>. If it supports importing the repository root, the root [`SKILL.md`](SKILL.md) is the Frontier Router entry point. The RADAR VIBE QUEUE skill is a narrower sub-router for this repository’s workflow pack. The `skills/radar-meta` directory includes its supporting `references/` files.
 
@@ -60,6 +61,7 @@ Or download the repository archive: <https://github.com/remRADAR/radar-vibe-queu
 | Workflow | Prompt file | Matching skill |
 |---|---|---|
 | General first-pass skill router | [`queues/00-router.md`](queues/00-router.md) | [`skills/frontier-router`](skills/frontier-router) |
+| Agentopedia specialist discovery | [`queues/agentopedia.md`](queues/agentopedia.md) | [`skills/agentopedia`](skills/agentopedia) |
 | RADARMeta social intelligence | [`queues/radarmeta-social-intelligence.md`](queues/radarmeta-social-intelligence.md) | [`skills/radar-meta`](skills/radar-meta) |
 | RADARMeta monitoring cycle | [`queues/radarmeta-monitoring-cycle.md`](queues/radarmeta-monitoring-cycle.md) | [`skills/radar-meta`](skills/radar-meta) |
 | RADARMeta following hygiene | [`queues/radarmeta-following-hygiene.md`](queues/radarmeta-following-hygiene.md) | [`skills/radar-meta`](skills/radar-meta) |

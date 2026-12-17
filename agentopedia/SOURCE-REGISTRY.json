@@ -1,0 +1,399 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "source-registry",
+  "sources": [
+    {
+      "id": "source.mcp-spec",
+      "title": "Model Context Protocol specification",
+      "author_or_organization": "Model Context Protocol",
+      "canonical_url": "https://modelcontextprotocol.io/specification/latest",
+      "direct_pdf_url": null,
+      "resource_type": "official-documentation",
+      "publication_or_version": "latest",
+      "disciplines": [
+        "agent-orchestration"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative official-documentation reference for agent-orchestration."
+    },
+    {
+      "id": "source.openai-agents",
+      "title": "OpenAI Agents SDK",
+      "author_or_organization": "OpenAI",
+      "canonical_url": "https://openai.github.io/openai-agents-python/",
+      "direct_pdf_url": null,
+      "resource_type": "official-documentation",
+      "publication_or_version": "latest",
+      "disciplines": [
+        "ai-ml",
+        "agent-orchestration"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative official-documentation reference for ai-ml, agent-orchestration."
+    },
+    {
+      "id": "source.anthropic-building-effective-agents",
+      "title": "Building effective agents",
+      "author_or_organization": "Anthropic",
+      "canonical_url": "https://www.anthropic.com/research/building-effective-agents",
+      "direct_pdf_url": null,
+      "resource_type": "technical-article",
+      "publication_or_version": "2024",
+      "disciplines": [
+        "agent-orchestration"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative technical-article reference for agent-orchestration."
+    },
+    {
+      "id": "source.agent-skills",
+      "title": "Agent Skills",
+      "author_or_organization": "Anthropic",
+      "canonical_url": "https://www.anthropic.com/news/skills",
+      "direct_pdf_url": null,
+      "resource_type": "technical-article",
+      "publication_or_version": "2025",
+      "disciplines": [
+        "agent-orchestration"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative technical-article reference for agent-orchestration."
+    },
+    {
+      "id": "source.python",
+      "title": "Python documentation",
+      "author_or_organization": "Python Software Foundation",
+      "canonical_url": "https://docs.python.org/3/",
+      "direct_pdf_url": null,
+      "resource_type": "official-documentation",
+      "publication_or_version": "3",
+      "disciplines": [
+        "software-fullstack"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative official-documentation reference for software-fullstack."
+    },
+    {
+      "id": "source.typescript",
+      "title": "TypeScript Handbook",
+      "author_or_organization": "Microsoft",
+      "canonical_url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+      "direct_pdf_url": null,
+      "resource_type": "official-documentation",
+      "publication_or_version": "latest",
+      "disciplines": [
+        "software-fullstack"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative official-documentation reference for software-fullstack."
+    },
+    {
+      "id": "source.react",
+      "title": "React documentation",
+      "author_or_organization": "Meta Open Source",
+      "canonical_url": "https://react.dev/learn",
+      "direct_pdf_url": null,
+      "resource_type": "official-documentation",
+      "publication_or_version": "latest",
+      "disciplines": [
+        "software-fullstack"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative official-documentation reference for software-fullstack."
+    },
+    {
+      "id": "source.node",
+      "title": "Node.js documentation",
+      "author_or_organization": "OpenJS Foundation",
+      "canonical_url": "https://nodejs.org/docs/latest/api/",
+      "direct_pdf_url": null,
+      "resource_type": "official-documentation",
+      "publication_or_version": "latest",
+      "disciplines": [
+        "software-fullstack"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative official-documentation reference for software-fullstack."
+    },
+    {
+      "id": "source.docker",
+      "title": "Docker documentation",
+      "author_or_organization": "Docker",
+      "canonical_url": "https://docs.docker.com/",
+      "direct_pdf_url": null,
+      "resource_type": "official-documentation",
+      "publication_or_version": "latest",
+      "disciplines": [
+        "cloud-infrastructure"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative official-documentation reference for cloud-infrastructure."
+    },
+    {
+      "id": "source.git",
+      "title": "Git documentation",
+      "author_or_organization": "Git project",
+      "canonical_url": "https://git-scm.com/docs",
+      "direct_pdf_url": null,
+      "resource_type": "official-documentation",
+      "publication_or_version": "latest",
+      "disciplines": [
+        "software-fullstack"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative official-documentation reference for software-fullstack."
+    },
+    {
+      "id": "source.threejs",
+      "title": "Three.js documentation",
+      "author_or_organization": "Three.js",
+      "canonical_url": "https://threejs.org/docs/",
+      "direct_pdf_url": null,
+      "resource_type": "official-documentation",
+      "publication_or_version": "latest",
+      "disciplines": [
+        "3d-graphics"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative official-documentation reference for 3d-graphics."
+    },
+    {
+      "id": "source.webgl",
+      "title": "WebGL specification",
+      "author_or_organization": "Khronos Group",
+      "canonical_url": "https://registry.khronos.org/webgl/specs/latest/2.0/",
+      "direct_pdf_url": null,
+      "resource_type": "standard",
+      "publication_or_version": "2.0",
+      "disciplines": [
+        "3d-graphics"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative standard reference for 3d-graphics."
+    },
+    {
+      "id": "source.webgpu",
+      "title": "WebGPU specification",
+      "author_or_organization": "W3C",
+      "canonical_url": "https://www.w3.org/TR/webgpu/",
+      "direct_pdf_url": null,
+      "resource_type": "standard",
+      "publication_or_version": "latest",
+      "disciplines": [
+        "3d-graphics"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative standard reference for 3d-graphics."
+    },
+    {
+      "id": "source.blender",
+      "title": "Blender manual",
+      "author_or_organization": "Blender Foundation",
+      "canonical_url": "https://docs.blender.org/manual/en/latest/",
+      "direct_pdf_url": null,
+      "resource_type": "official-documentation",
+      "publication_or_version": "latest",
+      "disciplines": [
+        "3d-graphics"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative official-documentation reference for 3d-graphics."
+    },
+    {
+      "id": "source.ros2",
+      "title": "ROS 2 documentation",
+      "author_or_organization": "Open Robotics",
+      "canonical_url": "https://docs.ros.org/en/rolling/",
+      "direct_pdf_url": null,
+      "resource_type": "official-documentation",
+      "publication_or_version": "rolling",
+      "disciplines": [
+        "robotics-physical-ai"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative official-documentation reference for robotics-physical-ai."
+    },
+    {
+      "id": "source.opencv",
+      "title": "OpenCV documentation",
+      "author_or_organization": "OpenCV",
+      "canonical_url": "https://docs.opencv.org/4.x/",
+      "direct_pdf_url": null,
+      "resource_type": "official-documentation",
+      "publication_or_version": "4.x",
+      "disciplines": [
+        "robotics-physical-ai"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative official-documentation reference for robotics-physical-ai."
+    },
+    {
+      "id": "source.aws-well-architected",
+      "title": "AWS Well-Architected Framework",
+      "author_or_organization": "AWS",
+      "canonical_url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+      "direct_pdf_url": null,
+      "resource_type": "official-guidance",
+      "publication_or_version": "latest",
+      "disciplines": [
+        "cloud-infrastructure"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative official-guidance reference for cloud-infrastructure."
+    },
+    {
+      "id": "source.kubernetes",
+      "title": "Kubernetes documentation",
+      "author_or_organization": "CNCF",
+      "canonical_url": "https://kubernetes.io/docs/home/",
+      "direct_pdf_url": null,
+      "resource_type": "official-documentation",
+      "publication_or_version": "latest",
+      "disciplines": [
+        "cloud-infrastructure"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative official-documentation reference for cloud-infrastructure."
+    },
+    {
+      "id": "source.postgresql",
+      "title": "PostgreSQL documentation",
+      "author_or_organization": "PostgreSQL Global Development Group",
+      "canonical_url": "https://www.postgresql.org/docs/",
+      "direct_pdf_url": null,
+      "resource_type": "official-documentation",
+      "publication_or_version": "latest",
+      "disciplines": [
+        "cloud-infrastructure"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative official-documentation reference for cloud-infrastructure."
+    },
+    {
+      "id": "source.nist-ssdf",
+      "title": "Secure Software Development Framework",
+      "author_or_organization": "NIST",
+      "canonical_url": "https://csrc.nist.gov/Projects/ssdf",
+      "direct_pdf_url": null,
+      "resource_type": "standard-guidance",
+      "publication_or_version": "latest",
+      "disciplines": [
+        "cybersecurity-qa"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative standard-guidance reference for cybersecurity-qa."
+    },
+    {
+      "id": "source.owasp-top10",
+      "title": "OWASP Top 10",
+      "author_or_organization": "OWASP",
+      "canonical_url": "https://owasp.org/www-project-top-ten/",
+      "direct_pdf_url": null,
+      "resource_type": "security-guidance",
+      "publication_or_version": "2021",
+      "disciplines": [
+        "cybersecurity-qa"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative security-guidance reference for cybersecurity-qa."
+    },
+    {
+      "id": "source.playwright",
+      "title": "Playwright documentation",
+      "author_or_organization": "Microsoft",
+      "canonical_url": "https://playwright.dev/docs/intro",
+      "direct_pdf_url": null,
+      "resource_type": "official-documentation",
+      "publication_or_version": "latest",
+      "disciplines": [
+        "cybersecurity-qa"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative official-documentation reference for cybersecurity-qa."
+    },
+    {
+      "id": "source.pytest",
+      "title": "pytest documentation",
+      "author_or_organization": "pytest",
+      "canonical_url": "https://docs.pytest.org/en/stable/",
+      "direct_pdf_url": null,
+      "resource_type": "official-documentation",
+      "publication_or_version": "latest",
+      "disciplines": [
+        "cybersecurity-qa"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative official-documentation reference for cybersecurity-qa."
+    },
+    {
+      "id": "source.cloudflare",
+      "title": "Cloudflare developer documentation",
+      "author_or_organization": "Cloudflare",
+      "canonical_url": "https://developers.cloudflare.com/",
+      "direct_pdf_url": null,
+      "resource_type": "official-documentation",
+      "publication_or_version": "latest",
+      "disciplines": [
+        "cloud-infrastructure"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative official-documentation reference for cloud-infrastructure."
+    },
+    {
+      "id": "source.iso-25010",
+      "title": "ISO/IEC 25010 software quality model",
+      "author_or_organization": "ISO",
+      "canonical_url": "https://iso25000.com/index.php/en/iso-25000-standards/iso-25010",
+      "direct_pdf_url": null,
+      "resource_type": "standard-summary",
+      "publication_or_version": "2011",
+      "disciplines": [
+        "software-fullstack",
+        "cybersecurity-qa"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative standard-summary reference for software-fullstack, cybersecurity-qa."
+    },
+    {
+      "id": "source.rag-survey",
+      "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+      "author_or_organization": "Gao et al.",
+      "canonical_url": "https://arxiv.org/abs/2312.10997",
+      "direct_pdf_url": null,
+      "resource_type": "research-paper",
+      "publication_or_version": "2023",
+      "disciplines": [
+        "research-intelligence",
+        "ai-ml"
+      ],
+      "license_or_redistribution": "See canonical source; no source text redistributed",
+      "last_verified": "2026-12-17",
+      "agent_learning_summary": "Authoritative research-paper reference for research-intelligence, ai-ml."
+    }
+  ]
+}

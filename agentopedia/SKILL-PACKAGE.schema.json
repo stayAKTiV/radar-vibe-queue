@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Agentopedia Skill Package",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "path",
+    "family",
+    "levels",
+    "requires",
+    "outputs",
+    "permission_note"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^skill\\."
+    },
+    "name": {
+      "type": "string"
+    },
+    "path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "family": {
+      "type": "string"
+    },
+    "levels": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "enum": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "requires": {
+      "type": "array"
+    },
+    "outputs": {
+      "type": "array"
+    },
+    "permission_note": {
+      "type": "string"
+    }
+  }
+}

@@ -7,6 +7,19 @@
   "root_skill": "skills/frontier-router/SKILL.md",
   "modules": [
     {
+      "id": "agentopedia",
+      "file": "queues/agentopedia.md",
+      "skill": "skills/agentopedia/SKILL.md",
+      "triggers": [
+        "Agentopedia",
+        "specialist discovery",
+        "assemble a team",
+        "equip an agent",
+        "find appropriate specialist skills",
+        "tool and knowledge mapping"
+      ]
+    },
+    {
       "id": "radarmeta-social-intelligence",
       "file": "queues/radarmeta-social-intelligence.md",
       "skill": "skills/radar-meta/SKILL.md",
@@ -169,6 +182,7 @@
   ],
   "skills": [
     "skills/frontier-router/SKILL.md",
+    "skills/agentopedia/SKILL.md",
     "skills/radar-vibe-queue/SKILL.md",
     "skills/radar-meta/SKILL.md",
     "skills/universal-agent-architect/SKILL.md",

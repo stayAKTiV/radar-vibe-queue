@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Agentopedia Agent Profile",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "occupation_family",
+    "specialization",
+    "mission",
+    "responsibilities",
+    "knowledge",
+    "core_skills",
+    "supporting_skills",
+    "reasoning_requirements",
+    "tool_requirements",
+    "api_mcp_requirements",
+    "runtime_requirements",
+    "memory_requirements",
+    "execution_procedure",
+    "evaluation_criteria",
+    "security_boundaries",
+    "permission_requirements",
+    "escalation_and_handoff"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^agent\\."
+    },
+    "name": {
+      "type": "string"
+    },
+    "occupation_family": {
+      "type": "string"
+    },
+    "specialization": {
+      "type": "string"
+    },
+    "mission": {
+      "type": "string"
+    },
+    "responsibilities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "knowledge": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "core_skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "supporting_skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "reasoning_requirements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "tool_requirements": {
+      "type": "array"
+    },
+    "api_mcp_requirements": {
+      "type": "array"
+    },
+    "runtime_requirements": {
+      "type": "array"
+    },
+    "memory_requirements": {
+      "type": "array"
+    },
+    "execution_procedure": {
+      "type": "array"
+    },
+    "evaluation_criteria": {
+      "type": "array"
+    },
+    "security_boundaries": {
+      "type": "array"
+    },
+    "permission_requirements": {
+      "type": "array"
+    },
+    "escalation_and_handoff": {
+      "type": "array"
+    }
+  }
+}

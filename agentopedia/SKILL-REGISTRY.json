@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "skill-registry",
+  "skills": [
+    {
+      "id": "skill.agentopedia",
+      "name": "Agentopedia discovery and governed orchestration",
+      "path": "skills/agentopedia/SKILL.md",
+      "family": "agent-orchestration",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "requires": [],
+      "outputs": [
+        "traceable work product",
+        "verification evidence"
+      ],
+      "permission_note": "does not grant authorization"
+    },
+    {
+      "id": "skill.frontier-router",
+      "name": "Project-aware first-pass routing",
+      "path": "skills/frontier-router/SKILL.md",
+      "family": "agent-orchestration",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "requires": [],
+      "outputs": [
+        "traceable work product",
+        "verification evidence"
+      ],
+      "permission_note": "does not grant authorization"
+    },
+    {
+      "id": "skill.universal-agent-architect",
+      "name": "Governed agent and tool architecture",
+      "path": "skills/universal-agent-architect/SKILL.md",
+      "family": "agent-orchestration",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "requires": [],
+      "outputs": [
+        "traceable work product",
+        "verification evidence"
+      ],
+      "permission_note": "does not grant authorization"
+    },
+    {
+      "id": "skill.application-engineering",
+      "name": "Product and application implementation",
+      "path": "skills/application-engineering/SKILL.md",
+      "family": "software-fullstack",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "requires": [],
+      "outputs": [
+        "traceable work product",
+        "verification evidence"
+      ],
+      "permission_note": "does not grant authorization"
+    },
+    {
+      "id": "skill.web-development",
+      "name": "Web product implementation and review",
+      "path": "skills/web-development/SKILL.md",
+      "family": "software-fullstack",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "requires": [],
+      "outputs": [
+        "traceable work product",
+        "verification evidence"
+      ],
+      "permission_note": "does not grant authorization"
+    },
+    {
+      "id": "skill.debug-incident",
+      "name": "Debugging and incident response",
+      "path": "skills/debug-incident/SKILL.md",
+      "family": "cybersecurity-qa",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "requires": [],
+      "outputs": [
+        "traceable work product",
+        "verification evidence"
+      ],
+      "permission_note": "does not grant authorization"
+    },
+    {
+      "id": "skill.market-intelligence",
+      "name": "Company and market research",
+      "path": "skills/market-intelligence/SKILL.md",
+      "family": "research-intelligence",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "requires": [],
+      "outputs": [
+        "traceable work product",
+        "verification evidence"
+      ],
+      "permission_note": "does not grant authorization"
+    },
+    {
+      "id": "skill.code-language",
+      "name": "Language and runtime engineering",
+      "path": "skills/code-language/SKILL.md",
+      "family": "software-fullstack",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "requires": [],
+      "outputs": [
+        "traceable work product",
+        "verification evidence"
+      ],
+      "permission_note": "does not grant authorization"
+    },
+    {
+      "id": "skill.agent-continuation",
+      "name": "Cross-agent continuation and handoff",
+      "path": "skills/agent-continuation/SKILL.md",
+      "family": "agent-orchestration",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "requires": [],
+      "outputs": [
+        "traceable work product",
+        "verification evidence"
+      ],
+      "permission_note": "does not grant authorization"
+    },
+    {
+      "id": "skill.research-synthesis",
+      "name": "Source-backed technical research synthesis",
+      "path": null,
+      "family": "research-intelligence",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "requires": [],
+      "outputs": [
+        "traceable work product",
+        "verification evidence"
+      ],
+      "permission_note": "does not grant authorization"
+    },
+    {
+      "id": "skill.registry-validation",
+      "name": "Validate structured registries and references",
+      "path": "scripts/validate_agentopedia.py",
+      "family": "agent-orchestration",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "requires": [],
+      "outputs": [
+        "traceable work product",
+        "verification evidence"
+      ],
+      "permission_note": "does not grant authorization"
+    }
+  ]
+}

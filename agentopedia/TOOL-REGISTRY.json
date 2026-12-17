@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "tool-registry",
+  "tools": [
+    {
+      "id": "tool.filesystem",
+      "name": "Workspace filesystem",
+      "capabilities": [
+        "read/write"
+      ],
+      "scope": "workspace-scoped",
+      "availability": "must be checked at runtime",
+      "authorization_required": true
+    },
+    {
+      "id": "tool.shell",
+      "name": "Command execution",
+      "capabilities": [
+        "execute"
+      ],
+      "scope": "bounded command",
+      "availability": "must be checked at runtime",
+      "authorization_required": true
+    },
+    {
+      "id": "tool.git",
+      "name": "Version control",
+      "capabilities": [
+        "read/write"
+      ],
+      "scope": "repository-scoped",
+      "availability": "must be checked at runtime",
+      "authorization_required": true
+    },
+    {
+      "id": "tool.http-read",
+      "name": "Read public HTTP resources",
+      "capabilities": [
+        "external-read"
+      ],
+      "scope": "named URL",
+      "availability": "must be checked at runtime",
+      "authorization_required": true
+    },
+    {
+      "id": "tool.github",
+      "name": "GitHub repository operations",
+      "capabilities": [
+        "external-read"
+      ],
+      "scope": "authorized repository",
+      "availability": "must be checked at runtime",
+      "authorization_required": true
+    },
+    {
+      "id": "tool.mcp",
+      "name": "Model Context Protocol server",
+      "capabilities": [
+        "execute"
+      ],
+      "scope": "configured server",
+      "availability": "must be checked at runtime",
+      "authorization_required": true
+    },
+    {
+      "id": "tool.rag-retriever",
+      "name": "Source-attributed retrieval",
+      "capabilities": [
+        "read"
+      ],
+      "scope": "configured knowledge base",
+      "availability": "must be checked at runtime",
+      "authorization_required": false
+    },
+    {
+      "id": "tool.python",
+      "name": "Python runtime",
+      "capabilities": [
+        "execute"
+      ],
+      "scope": "sandbox or project",
+      "availability": "must be checked at runtime",
+      "authorization_required": true
+    },
+    {
+      "id": "tool.node",
+      "name": "Node.js runtime",
+      "capabilities": [
+        "execute"
+      ],
+      "scope": "sandbox or project",
+      "availability": "must be checked at runtime",
+      "authorization_required": true
+    },
+    {
+      "id": "tool.docker",
+      "name": "Container runtime",
+      "capabilities": [
+        "execute"
+      ],
+      "scope": "authorized host",
+      "availability": "must be checked at runtime",
+      "authorization_required": true
+    },
+    {
+      "id": "tool.playwright",
+      "name": "Browser verification",
+      "capabilities": [
+        "execute"
+      ],
+      "scope": "named test target",
+      "availability": "must be checked at runtime",
+      "authorization_required": true
+    },
+    {
+      "id": "tool.pytest",
+      "name": "Python test runner",
+      "capabilities": [
+        "execute"
+      ],
+      "scope": "project tests",
+      "availability": "must be checked at runtime",
+      "authorization_required": true
+    },
+    {
+      "id": "tool.blender",
+      "name": "Blender runtime",
+      "capabilities": [
+        "execute"
+      ],
+      "scope": "authorized workspace",
+      "availability": "must be checked at runtime",
+      "authorization_required": true
+    },
+    {
+      "id": "tool.ros2",
+      "name": "ROS 2 runtime",
+      "capabilities": [
+        "execute"
+      ],
+      "scope": "authorized robotics environment",
+      "availability": "must be checked at runtime",
+      "authorization_required": true
+    },
+    {
+      "id": "tool.cloud-provider",
+      "name": "Cloud provider API",
+      "capabilities": [
+        "external-write"
+      ],
+      "scope": "explicit account and resource",
+      "availability": "must be checked at runtime",
+      "authorization_required": true
+    }
+  ]
+}
