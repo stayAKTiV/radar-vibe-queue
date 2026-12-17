@@ -1,0 +1,25 @@
+name: agentopedia
+
+on:
+  push:
+    branches: [main, "feat/**"]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate registries and schemas
+        run: python3 scripts/validate_agentopedia.py
+      - name: Run activation and regression tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Check generated files are up to date
+        run: |
+          python3 scripts/build_agentopedia_registries.py
+          python3 scripts/build_research_index_pdf.py
+          git diff --exit-code -- agentopedia docs/research/agentopedia-research-index.md docs/research/agentopedia-research-index.pdf

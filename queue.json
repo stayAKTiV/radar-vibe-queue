@@ -1,11 +1,24 @@
 {
   "name": "RADAR VIBE QUEUE",
-  "version": "1.5.0",
-  "description": "Portable prompt queue with 14 focused workflows and 13 importable skills for RADAR social intelligence, agent handoffs, AI builders, engineering, finance research, and authorized product study.",
+  "version": "1.6.0",
+  "description": "Portable prompt queue with 15 focused workflows and 22 importable skills for RADAR social intelligence, agent handoffs, AI builders, engineering, finance research, authorized product study, and Agentopedia specialist discovery.",
   "entrypoint": "SKILL.md",
   "router": "queues/00-router.md",
   "root_skill": "skills/frontier-router/SKILL.md",
   "modules": [
+    {
+      "id": "agentopedia",
+      "file": "queues/agentopedia.md",
+      "skill": "skills/agentopedia/SKILL.md",
+      "triggers": [
+        "Agentopedia",
+        "specialist discovery",
+        "assemble a team",
+        "equip an agent",
+        "find appropriate specialist skills",
+        "tool and knowledge mapping"
+      ]
+    },
     {
       "id": "radarmeta-social-intelligence",
       "file": "queues/radarmeta-social-intelligence.md",
@@ -169,6 +182,7 @@
   ],
   "skills": [
     "skills/frontier-router/SKILL.md",
+    "skills/agentopedia/SKILL.md",
     "skills/radar-vibe-queue/SKILL.md",
     "skills/radar-meta/SKILL.md",
     "skills/universal-agent-architect/SKILL.md",
@@ -180,7 +194,15 @@
     "skills/code-language/SKILL.md",
     "skills/authorized-product-study/SKILL.md",
     "skills/agent-continuation/SKILL.md",
-    "skills/immersive-image-animation/SKILL.md"
+    "skills/immersive-image-animation/SKILL.md",
+    "skills/ai-agent-engineering/SKILL.md",
+    "skills/ros2-node-engineering/SKILL.md",
+    "skills/threejs-scene-engineering/SKILL.md",
+    "skills/animation-direction/SKILL.md",
+    "skills/cloudflare-worker-audit/SKILL.md",
+    "skills/security-assessment/SKILL.md",
+    "skills/research-synthesis/SKILL.md",
+    "skills/registry-validation/SKILL.md"
   ],
   "portability": {
     "format": "Markdown + YAML frontmatter + JSON",

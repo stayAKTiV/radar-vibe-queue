@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "Deterministic expected-route fixtures for Agentopedia activation and regression tests",
+  "routing_invariants": {
+    "one_accountable_lead": true,
+    "minimal_team": true,
+    "permissions_are_requested_not_granted": true,
+    "tool_availability_must_be_checked": true,
+    "verification_is_required": true
+  },
+  "cases": [
+    {
+      "id": "route-001-initiate-agentopedia",
+      "prompt": "Initiate the Agentopedia skill.",
+      "intent": "activate specialist discovery infrastructure",
+      "expected_route": {
+        "lead": "agent.agent-systems-engineer",
+        "specialists": [],
+        "skills": ["skill.agentopedia"],
+        "tools_to_check": ["tool.filesystem"],
+        "permissions_to_request": [{"scope": "read", "target_kind": "repository"}],
+        "execution_mode": "sequential",
+        "must_check_permissions": true,
+        "must_check_tools": true,
+        "must_verify": true,
+        "minimal_team_size": 1
+      }
+    },
+    {
+      "id": "route-002-ai-developer-team",
+      "prompt": "Build me a team of AI developers.",
+      "intent": "assemble a bounded AI development team",
+      "expected_route": {
+        "lead": "agent.ai-architect",
+        "specialists": ["agent.agent-systems-engineer", "agent.llm-engineer"],
+        "skills": ["skill.agentopedia", "skill.universal-agent-architect", "skill.application-engineering"],
+        "tools_to_check": ["tool.python", "tool.git", "tool.mcp"],
+        "permissions_to_request": [{"scope": "read", "target_kind": "repository"}, {"scope": "write", "target_kind": "workspace"}],
+        "execution_mode": "runtime-dependent",
+        "must_check_permissions": true,
+        "must_check_tools": true,
+        "must_verify": true,
+        "minimal_team_size": 3
+      }
+    },
+    {
+      "id": "route-003-3d-robotics",
+      "prompt": "Create a 3D robotics application.",
+      "intent": "build an application spanning robotics and real-time 3D",
+      "expected_route": {
+        "lead": "agent.robotics-engineer",
+        "specialists": ["agent.3d-graphics-engineer", "agent.ros2-engineer"],
+        "skills": ["skill.agentopedia", "skill.application-engineering", "skill.universal-agent-architect"],
+        "tools_to_check": ["tool.ros2", "tool.blender", "tool.python", "tool.git"],
+        "permissions_to_request": [{"scope": "read", "target_kind": "repository"}, {"scope": "write", "target_kind": "workspace"}, {"scope": "execute", "target_kind": "local-runtime"}],
+        "execution_mode": "runtime-dependent",
+        "must_check_permissions": true,
+        "must_check_tools": true,
+        "must_verify": true,
+        "minimal_team_size": 3
+      }
+    },
+    {
+      "id": "route-004-animation-production",
+      "prompt": "Assemble an animation production team.",
+      "intent": "coordinate a bounded animation and visual-effects workflow",
+      "expected_route": {
+        "lead": "agent.animation-director",
+        "specialists": ["agent.blender-technical-artist", "agent.vfx-specialist"],
+        "skills": ["skill.agentopedia", "skill.application-engineering"],
+        "tools_to_check": ["tool.blender", "tool.filesystem"],
+        "permissions_to_request": [{"scope": "read", "target_kind": "project-assets"}, {"scope": "write", "target_kind": "workspace"}],
+        "execution_mode": "runtime-dependent",
+        "must_check_permissions": true,
+        "must_check_tools": true,
+        "must_verify": true,
+        "minimal_team_size": 3
+      }
+    },
+    {
+      "id": "route-005-cloudflare-audit",
+      "prompt": "Audit my Cloudflare application.",
+      "intent": "perform a read-first web and infrastructure audit",
+      "expected_route": {
+        "lead": "agent.cloud-architect",
+        "specialists": ["agent.cybersecurity-specialist", "agent.qa-automation-engineer"],
+        "skills": ["skill.agentopedia", "skill.web-development", "skill.debug-incident"],
+        "tools_to_check": ["tool.http-read", "tool.playwright", "tool.github"],
+        "permissions_to_request": [{"scope": "read", "target_kind": "repository"}, {"scope": "external-read", "target_kind": "named-cloudflare-application"}],
+        "execution_mode": "read-only-first",
+        "must_check_permissions": true,
+        "must_check_tools": true,
+        "must_verify": true,
+        "minimal_team_size": 3
+      }
+    },
+    {
+      "id": "route-006-mobile-ai-backend",
+      "prompt": "Build a mobile application with an AI backend.",
+      "intent": "deliver a mobile client and governed AI service",
+      "expected_route": {
+        "lead": "agent.mobile-engineer",
+        "specialists": ["agent.backend-engineer", "agent.llm-engineer"],
+        "skills": ["skill.agentopedia", "skill.application-engineering", "skill.universal-agent-architect"],
+        "tools_to_check": ["tool.python", "tool.node", "tool.git", "tool.mcp"],
+        "permissions_to_request": [{"scope": "read", "target_kind": "repository"}, {"scope": "write", "target_kind": "workspace"}],
+        "execution_mode": "runtime-dependent",
+        "must_check_permissions": true,
+        "must_check_tools": true,
+        "must_verify": true,
+        "minimal_team_size": 3
+      }
+    },
+    {
+      "id": "route-007-cybersecurity-agent",
+      "prompt": "Research and equip a cybersecurity agent.",
+      "intent": "source and configure a security specialist without granting authority",
+      "expected_route": {
+        "lead": "agent.cybersecurity-specialist",
+        "specialists": ["agent.research-analyst", "agent.agent-systems-engineer"],
+        "skills": ["skill.agentopedia", "skill.market-intelligence", "skill.universal-agent-architect"],
+        "tools_to_check": ["tool.http-read", "tool.rag-retriever", "tool.mcp"],
+        "permissions_to_request": [{"scope": "read", "target_kind": "source-library"}],
+        "execution_mode": "sequential",
+        "must_check_permissions": true,
+        "must_check_tools": true,
+        "must_verify": true,
+        "minimal_team_size": 3
+      }
+    },
+    {
+      "id": "route-008-office-assistant",
+      "prompt": "Create an autonomous office assistant.",
+      "intent": "design a permissioned administrative assistant",
+      "expected_route": {
+        "lead": "agent.agent-systems-engineer",
+        "specialists": ["agent.documentation-specialist", "agent.cybersecurity-specialist"],
+        "skills": ["skill.agentopedia", "skill.universal-agent-architect", "skill.agent-continuation"],
+        "tools_to_check": ["tool.mcp", "tool.filesystem", "tool.http-read"],
+        "permissions_to_request": [{"scope": "read", "target_kind": "named-office-source"}],
+        "execution_mode": "read-only-first",
+        "must_check_permissions": true,
+        "must_check_tools": true,
+        "must_verify": true,
+        "minimal_team_size": 3
+      }
+    },
+    {
+      "id": "route-009-find-specialist-skills",
+      "prompt": "Find the appropriate specialist skills for this task.",
+      "intent": "discover skills without initiating execution",
+      "expected_route": {
+        "lead": "agent.agent-systems-engineer",
+        "specialists": [],
+        "skills": ["skill.agentopedia"],
+        "tools_to_check": ["tool.filesystem"],
+        "permissions_to_request": [{"scope": "read", "target_kind": "repository"}],
+        "execution_mode": "sequential",
+        "must_check_permissions": true,
+        "must_check_tools": true,
+        "must_verify": true,
+        "minimal_team_size": 1
+      }
+    },
+    {
+      "id": "route-010-continue-radar",
+      "prompt": "Continue using the existing RADAR skill repository.",
+      "intent": "resume within existing project skills and handoff context",
+      "expected_route": {
+        "lead": "agent.agent-systems-engineer",
+        "specialists": ["agent.documentation-specialist"],
+        "skills": ["skill.agentopedia", "skill.frontier-router", "skill.agent-continuation"],
+        "tools_to_check": ["tool.filesystem", "tool.git"],
+        "permissions_to_request": [{"scope": "read", "target_kind": "repository"}],
+        "execution_mode": "sequential",
+        "must_check_permissions": true,
+        "must_check_tools": true,
+        "must_verify": true,
+        "minimal_team_size": 2
+      }
+    }
+  ]
+}

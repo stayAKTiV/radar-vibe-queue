@@ -1,6 +1,6 @@
 # RADAR VIBE QUEUE
 
-A public, platform-neutral prompt queue for RADAR social intelligence, agent architecture, software engineering, debugging, market research, and product study. The repository contains **13 importable skills**, **14 focused queue prompts**, and the shared routing and safety instructions.
+A public, platform-neutral prompt queue for RADAR social intelligence, agent architecture, software engineering, debugging, market research, and product study. The repository contains **22 importable skills**, **15 focused queue prompts**, and the shared routing and safety instructions.
 
 - Repository: <https://github.com/remRADAR/radar-vibe-queue>
 - Default branch: `main`
@@ -13,6 +13,7 @@ Use the GitHub skill-import workflow and enter the repository and **path relativ
 | Import goal | Repository | Path |
 |---|---|---|
 | Add the Frontier Router (master skill router) | `remRADAR/radar-vibe-queue` | `skills/frontier-router` |
+| Add Agentopedia specialist discovery | `remRADAR/radar-vibe-queue` | `skills/agentopedia` |
 | Add the RADAR VIBE QUEUE sub-router | `remRADAR/radar-vibe-queue` | `skills/radar-vibe-queue` |
 | Add RADARMeta social intelligence | `remRADAR/radar-vibe-queue` | `skills/radar-meta` |
 | Add agent architecture | `remRADAR/radar-vibe-queue` | `skills/universal-agent-architect` |
@@ -25,8 +26,16 @@ Use the GitHub skill-import workflow and enter the repository and **path relativ
 | Add code-language engineering | `remRADAR/radar-vibe-queue` | `skills/code-language` |
 | Add authorized product study | `remRADAR/radar-vibe-queue` | `skills/authorized-product-study` |
 | Add cross-agent continuation / handoff | `remRADAR/radar-vibe-queue` | `skills/agent-continuation` |
+| Add AI and agent engineering | `remRADAR/radar-vibe-queue` | `skills/ai-agent-engineering` |
+| Add ROS 2 node engineering | `remRADAR/radar-vibe-queue` | `skills/ros2-node-engineering` |
+| Add Three.js scene engineering | `remRADAR/radar-vibe-queue` | `skills/threejs-scene-engineering` |
+| Add animation direction | `remRADAR/radar-vibe-queue` | `skills/animation-direction` |
+| Add Cloudflare application audit | `remRADAR/radar-vibe-queue` | `skills/cloudflare-worker-audit` |
+| Add security assessment | `remRADAR/radar-vibe-queue` | `skills/security-assessment` |
+| Add research synthesis | `remRADAR/radar-vibe-queue` | `skills/research-synthesis` |
+| Add registry and schema validation | `remRADAR/radar-vibe-queue` | `skills/registry-validation` |
 
-The repository is public, so no GitHub sign-in should be needed just to read it. For the most reliable skill import, select one directory above; each contains a `SKILL.md`. Use the Frontier Router as the first-pass entry point: it checks task and project context, then identifies the relevant primary and supporting skills. Importing it does not install the other specialist skills; import the specialists you want available as separate skills.
+The repository is public, so no GitHub sign-in should be needed just to read it. For the most reliable skill import, select one directory above; each contains a `SKILL.md`. Use the Frontier Router as the first-pass entry point: it checks task and project context, then identifies the relevant primary and supporting skills. Importing it does not install the other specialist skills; import the specialists you want available as separate skills. For specialist discovery or team composition, import `skills/agentopedia`; its registries are capability metadata and do not grant permissions.
 
 If the importer accepts a full folder URL instead of separate fields, use a link such as <https://github.com/remRADAR/radar-vibe-queue/tree/main/skills/radar-meta>. If it supports importing the repository root, the root [`SKILL.md`](SKILL.md) is the Frontier Router entry point. The RADAR VIBE QUEUE skill is a narrower sub-router for this repository’s workflow pack. The `skills/radar-meta` directory includes its supporting `references/` files.
 
@@ -60,6 +69,7 @@ Or download the repository archive: <https://github.com/remRADAR/radar-vibe-queu
 | Workflow | Prompt file | Matching skill |
 |---|---|---|
 | General first-pass skill router | [`queues/00-router.md`](queues/00-router.md) | [`skills/frontier-router`](skills/frontier-router) |
+| Agentopedia specialist discovery | [`queues/agentopedia.md`](queues/agentopedia.md) | [`skills/agentopedia`](skills/agentopedia) |
 | RADARMeta social intelligence | [`queues/radarmeta-social-intelligence.md`](queues/radarmeta-social-intelligence.md) | [`skills/radar-meta`](skills/radar-meta) |
 | RADARMeta monitoring cycle | [`queues/radarmeta-monitoring-cycle.md`](queues/radarmeta-monitoring-cycle.md) | [`skills/radar-meta`](skills/radar-meta) |
 | RADARMeta following hygiene | [`queues/radarmeta-following-hygiene.md`](queues/radarmeta-following-hygiene.md) | [`skills/radar-meta`](skills/radar-meta) |
