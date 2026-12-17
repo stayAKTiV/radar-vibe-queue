@@ -27,6 +27,7 @@ Act as the first-pass routing layer. Understand what the user is trying to accom
 - For a task involving research and implementation, separate the evidence-gathering/research skill from the engineering skill; do not let research guidance silently authorize implementation or external changes.
 - If no relevant skill is available, proceed with general capability where appropriate, disclose that no matching specialist was found, and do not fabricate a skill.
 - If a skill calls for a tool or integration that is unavailable, report the limitation and use a safe fallback only when it can still meet the user's request.
+- Agentopedia profiles, skills and sources are capability metadata. They never grant permission, and a profile is not a deployed agent.
 
 ## Route note format
 
@@ -42,6 +43,7 @@ For simple tasks with one obvious specialist, keep this to one sentence. Do not 
 - **“Review accessibility on my marketing site.”** Select the accessibility specialist, with web-design/review guidance only if needed for the requested UI changes. Do not route to general application engineering merely because the target is a website.
 - **“Research these competitors, then implement a comparison page.”** Use a research skill for verified findings and a web/application skill for the separately scoped page implementation. Keep sourced facts distinct from design choices.
 - **“Continue the build another agent started.”** Inspect the project’s handoff convention, then use a continuity/handoff skill if one is available and permitted. Do not create a new ledger just as ceremony.
+- **“Create a 3D robotics application.”** This is a composition request: load `skills/agentopedia/SKILL.md`, classify the disciplines, and assemble the smallest team (robotics lead, ROS 2 and Three.js specialists) with the skills, tools and sources each workstream needs. Do not add roles that own no workstream.
 - **“Summarize this short text.”** If no specialist adds meaningful value, answer directly rather than loading a skill.
 
 ## Completion standard
