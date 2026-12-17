@@ -143,6 +143,10 @@ def check_agents(agents, tools, skills, sources):
         for sid in agent.get("supporting_skills", []):
             if sid.startswith("skill.") and sid not in skill_ids:
                 err(f"{aid}: unknown supporting skill {sid}")
+        # a skill must not be both core and supporting
+        overlap = set(agent.get("core_skills", [])) & set(agent.get("supporting_skills", []))
+        if overlap:
+            err(f"{aid}: skill listed as both core and supporting: {sorted(overlap)}")
         # source references
         for sid in agent.get("source_ids", []):
             if sid not in source_ids:
