@@ -23,7 +23,7 @@ It is a registry and a routing contract. It does not deploy agents, grant access
 | `AGENT-REGISTRY.json` | 36 specialist profiles |
 | `SKILL-REGISTRY.json` | 22 skill packages (existing RADAR skills + new specialists) |
 | `TOOL-REGISTRY.json` | 38 tool capabilities |
-| `SOURCE-REGISTRY.json` | 145 verified research sources |
+| `SOURCE-REGISTRY.json` | 152 verified research sources |
 
 ## Quick start
 

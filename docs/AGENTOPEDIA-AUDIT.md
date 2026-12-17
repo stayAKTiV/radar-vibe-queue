@@ -60,7 +60,8 @@ Audit performed 2026-12-17 against `stayAKTiV/radar-vibe-queue` at `main` = `817
 1. Audit and inventory.
 2. Registries: families, agents, skills, tools, sources (JSON, single source of truth).
 3. Schemas + validator + negative tests.
-4. Ontology and research index generated from the registries; PDF built with wkhtmltopdf.
+4. Ontology and research index generated from the registries; PDF built by
+   `scripts/build_research_index_pdf.py` (dependency-free, base-14 fonts).
 5. Eight new specialist skill packages; existing skills registered unchanged.
 6. Deterministic router + 10 activation tests + regression tests.
 7. Frontier Router, `queue.json`, `README.md` integration.
