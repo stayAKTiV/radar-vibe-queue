@@ -8,14 +8,25 @@ from __future__ import annotations
 from dataclasses import dataclass, field, asdict
 import json
 import re
+import sys
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Protocol
 
 ROOT = Path(__file__).resolve().parents[2]
 REGISTRY = ROOT / "agentopedia"
+sys.path.insert(0, str(ROOT / "scripts"))
+import agentopedia_registry as REGISTRY_LOADER  # noqa: E402
 
 
 def _load(name: str, key: str) -> list[dict[str, Any]]:
+    if name == "AGENT-REGISTRY.json":
+        return REGISTRY_LOADER.load_agents()
+    if name == "SOURCE-REGISTRY.json":
+        return REGISTRY_LOADER.load_sources()
+    if name == "SKILL-REGISTRY.json":
+        return REGISTRY_LOADER.load_skills()
+    if name == "TOOL-REGISTRY.json":
+        return REGISTRY_LOADER.load_tools()
     return json.loads((REGISTRY / name).read_text(encoding="utf-8"))[key]
 
 

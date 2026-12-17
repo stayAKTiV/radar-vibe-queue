@@ -1,18 +1,21 @@
 import json
 import subprocess
+import sys
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+import agentopedia_registry as registry
 
 class AgentopediaRegressionTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.queue = json.loads((ROOT / "queue.json").read_text())
-        cls.agents = json.loads((ROOT / "agentopedia/AGENT-REGISTRY.json").read_text())["agents"]
-        cls.skills = json.loads((ROOT / "agentopedia/SKILL-REGISTRY.json").read_text())["skills"]
-        cls.tools = json.loads((ROOT / "agentopedia/TOOL-REGISTRY.json").read_text())["tools"]
-        cls.sources = json.loads((ROOT / "agentopedia/SOURCE-REGISTRY.json").read_text())["sources"]
+        cls.agents = registry.load_agents()
+        cls.skills = registry.load_skills()
+        cls.tools = registry.load_tools()
+        cls.sources = registry.load_sources()
         cls.route_fixtures = json.loads((ROOT / "tests/fixtures/agentopedia_routes.json").read_text())
 
     def test_registry_validator(self):
