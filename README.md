@@ -1,6 +1,6 @@
 # RADAR VIBE QUEUE
 
-A public, platform-neutral prompt queue for RADAR social intelligence, editorial publishing, CMS migration, infrastructure operations, music artist success, SEO and knowledge engineering, connector integration, browser QA, brand continuity, agent architecture, software engineering, debugging, market research, and product study. The repository contains **19 importable skills**, **22 focused queue prompts**, and the shared routing and safety instructions.
+A public, platform-neutral prompt queue for RADAR social intelligence, editorial publishing, CMS migration, infrastructure operations, music artist success, SEO and knowledge engineering, connector integration, browser QA, brand continuity, agent architecture, software engineering, debugging, market research, and product study. The repository contains **20 importable skills**, **23 focused queue prompts**, and the shared routing and safety instructions.
 
 - Repository: <https://github.com/remRADAR/radar-vibe-queue>
 - Default branch: `main`
@@ -26,6 +26,7 @@ Use the GitHub skill-import workflow and enter the repository and **path relativ
 | Add editorial publishing | `remRADAR/radar-vibe-queue` | `skills/radar-editorial-publishing` |
 | Add RADARSite CMS migration | `remRADAR/radar-vibe-queue` | `skills/radarsite-cms-migration` |
 | Add infrastructure ops | `remRADAR/radar-vibe-queue` | `skills/radar-infrastructure-ops` |
+| Add end-to-end application deployment | `remRADAR/radar-vibe-queue` | `skills/application-deployment-engineer` |
 | Add music artist success | `remRADAR/radar-vibe-queue` | `skills/music-artist-success` |
 | Add SEO & knowledge engineering | `remRADAR/radar-vibe-queue` | `skills/radar-seo-knowledge-engineering` |
 | Add connector integration | `remRADAR/radar-vibe-queue` | `skills/radar-connector-integration` |
@@ -44,6 +45,7 @@ After importing a skill, give Manus the task, its goal, relevant context, and co
 - “Use `queues/radar-release-portal.md` with the web-development skill to plan this portal change; inspect the project before editing.”
 - “Use `queues/00-router.md` to route this task to the smallest relevant module.”
 - “Use `queues/radar-editorial-publishing.md` to move this Notion draft through review without publishing it.”
+- “Use `queues/application-deployment-engineer.md` to audit and deploy this application with persistent services and production verification.”
 
 A **skill** is reusable agent guidance; a **queue prompt** is a copy-ready recipe for a particular task. Prompt files under `queues/` are Markdown documents, not skill-import directories. The router or skill does not grant connector access, credentials, or permission to take actions.
 
@@ -83,6 +85,7 @@ Or download the repository archive: <https://github.com/remRADAR/radar-vibe-queu
 | Editorial publishing | [`queues/radar-editorial-publishing.md`](queues/radar-editorial-publishing.md) | [`skills/radar-editorial-publishing`](skills/radar-editorial-publishing) |
 | RADARSite CMS migration | [`queues/radarsite-cms-migration.md`](queues/radarsite-cms-migration.md) | [`skills/radarsite-cms-migration`](skills/radarsite-cms-migration) |
 | Infrastructure ops | [`queues/radar-infrastructure-ops.md`](queues/radar-infrastructure-ops.md) | [`skills/radar-infrastructure-ops`](skills/radar-infrastructure-ops) |
+| Application deployment & infrastructure | [`queues/application-deployment-engineer.md`](queues/application-deployment-engineer.md) | [`skills/application-deployment-engineer`](skills/application-deployment-engineer) |
 | Music artist success | [`queues/music-artist-success.md`](queues/music-artist-success.md) | [`skills/music-artist-success`](skills/music-artist-success) |
 | SEO & knowledge engineering | [`queues/radar-seo-knowledge-engineering.md`](queues/radar-seo-knowledge-engineering.md) | [`skills/radar-seo-knowledge-engineering`](skills/radar-seo-knowledge-engineering) |
 | Connector integration | [`queues/radar-connector-integration.md`](queues/radar-connector-integration.md) | [`skills/radar-connector-integration`](skills/radar-connector-integration) |
