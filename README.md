@@ -1,6 +1,6 @@
 # RADAR VIBE QUEUE
 
-A public, platform-neutral prompt queue for RADAR social intelligence, agent architecture, software engineering, debugging, market research, and product study. The repository contains **13 importable skills**, **14 focused queue prompts**, and the shared routing and safety instructions.
+A public, platform-neutral prompt queue for RADAR social intelligence, agent architecture, software engineering, debugging, market research, and product study. The repository contains **14 importable skills**, **15 focused queue prompts**, and the shared routing and safety instructions.
 
 - Repository: <https://github.com/remRADAR/radar-vibe-queue>
 - Default branch: `main`
@@ -17,6 +17,7 @@ Use the GitHub skill-import workflow and enter the repository and **path relativ
 | Add RADARMeta social intelligence | `remRADAR/radar-vibe-queue` | `skills/radar-meta` |
 | Add agent architecture | `remRADAR/radar-vibe-queue` | `skills/universal-agent-architect` |
 | Add application engineering | `remRADAR/radar-vibe-queue` | `skills/application-engineering` |
+| Add deep project reconnaissance and architecture intelligence | `remRADAR/radar-vibe-queue` | `skills/project-core-intelligence` |
 | Add web development | `remRADAR/radar-vibe-queue` | `skills/web-development` |
 | Add immersive image animation | `remRADAR/radar-vibe-queue` | `skills/immersive-image-animation` |
 | Add Lovable / vibecode | `remRADAR/radar-vibe-queue` | `skills/lovable-vibecode` |
@@ -66,6 +67,7 @@ Or download the repository archive: <https://github.com/remRADAR/radar-vibe-queu
 | RADARMeta intelligence modes | [`queues/radarmeta-intelligence-modes.md`](queues/radarmeta-intelligence-modes.md) | [`skills/radar-meta`](skills/radar-meta) |
 | Universal agent architecture | [`queues/universal-agent-architect.md`](queues/universal-agent-architect.md) | [`skills/universal-agent-architect`](skills/universal-agent-architect) |
 | Application engineering | [`queues/application-engineering.md`](queues/application-engineering.md) | [`skills/application-engineering`](skills/application-engineering) |
+| Project core intelligence and deep repository reconnaissance | [`queues/project-core-intelligence.md`](queues/project-core-intelligence.md) | [`skills/project-core-intelligence`](skills/project-core-intelligence) |
 | Web development | [`queues/web-development.md`](queues/web-development.md) | [`skills/web-development`](skills/web-development) |
 | Lovable / vibecode | [`queues/lovable-vibecode.md`](queues/lovable-vibecode.md) | [`skills/lovable-vibecode`](skills/lovable-vibecode) |
 | Debugging and incident response | [`queues/debug-incident.md`](queues/debug-incident.md) | [`skills/debug-incident`](skills/debug-incident) |
