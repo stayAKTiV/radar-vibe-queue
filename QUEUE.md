@@ -26,3 +26,8 @@ The queue is a **router**, not a requirement to run every prompt in sequence.
 - **UNKNOWN / NOT VERIFIED:** unavailable or insufficiently tested.
 - **RECOMMENDATION:** proposed next step, not performed.
 - **ACTION COMPLETED:** only a confirmed action within the user's authorization.
+
+
+## Music editorial and release pitching
+
+For artist/release research, playlist fit, Spotify editorial pitches and other DSP editorial opportunities, load `skills/radarcharts-editorial-intelligence/SKILL.md` and follow `queues/radarcharts-editorial-intelligence.md`. Verify current platform rules and submission routes. Prepare by default; the queue does not authorize DSP submissions, editor outreach, metadata changes or campaign spend.

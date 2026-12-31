@@ -46,3 +46,8 @@ For simple tasks with one obvious specialist, keep this to one sentence. Do not 
 ## Completion standard
 
 Before finishing, confirm the selected specialist(s) matched the task, required project instructions were considered, and the requested result was verified at an appropriate level. Report the result, the checks performed, and material limitations—without claiming that a skill, tool, or action was available or completed unless confirmed.
+
+
+## Specialist route: RADARCharts Editorial Intelligence
+
+For artist/release research, Spotify editorial playlist pitching, DSP editorial opportunities, playlist fit and release-pitch dossiers, load `skills/radarcharts-editorial-intelligence/SKILL.md` and use `queues/radarcharts-editorial-intelligence.md`. This is a research-and-drafting skill; it does not grant DSP access or submission authority.
