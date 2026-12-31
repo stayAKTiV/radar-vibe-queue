@@ -18,3 +18,5 @@ Use this prompt to route a new task into the smallest useful queue module(s).
 - Daily brief, moderation, community, collaborations, trends, and growth modes → `radarmeta-intelligence-modes.md`.
 - RADARMusic artist release landing portal → `radar-release-portal.md` (support with the web-development skill).
 - Genuine cross-agent/session implementation handoff → `agent-continuation.md` (do not create a ledger for ordinary single-agent work).
+
+- Artist/release research, Spotify editorial pitching, DSP submissions and playlist-fit dossiers → `radarcharts-editorial-intelligence.md` (use the matching specialist skill; prepare only unless submission is explicitly authorized).
