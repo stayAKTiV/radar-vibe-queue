@@ -1,6 +1,6 @@
 # RADAR VIBE QUEUE
 
-A public, platform-neutral prompt queue for RADAR social intelligence, agent architecture, software engineering, debugging, market research, and product study. The repository contains **15 importable skills**, **15 focused queue prompts**, and the shared routing and safety instructions.
+A public, platform-neutral prompt queue for RADAR social intelligence, agent architecture, software engineering, debugging, market research, and product study. The repository contains **15 importable skills**, **16 focused queue prompts**, and the shared routing and safety instructions.
 
 - Repository: <https://github.com/remRADAR/radar-vibe-queue>
 - Default branch: `main`
@@ -21,6 +21,7 @@ Use the GitHub skill-import workflow and enter the repository and **path relativ
 | Add web development | `remRADAR/radar-vibe-queue` | `skills/web-development` |
 | Add immersive image animation | `remRADAR/radar-vibe-queue` | `skills/immersive-image-animation` |
 | Add faithful logo animation (After Effects, preserve artwork) | `remRADAR/radar-vibe-queue` | `skills/faithful-logo-animation` |
+| Add Apple Music artist wordmark production | `remRADAR/radar-vibe-queue` | `skills/apple-music-artist-wordmark` |
 | Add Lovable / vibecode | `remRADAR/radar-vibe-queue` | `skills/lovable-vibecode` |
 | Add debugging / incident response | `remRADAR/radar-vibe-queue` | `skills/debug-incident` |
 | Add market intelligence | `remRADAR/radar-vibe-queue` | `skills/market-intelligence` |
@@ -39,6 +40,7 @@ After importing a skill, give Manus the task, its goal, relevant context, and co
 - “Use the `radar-meta` skill and `queues/radarmeta-monitoring-cycle.md` to prepare a read-only comparison for this period.”
 - “Use `queues/radar-release-portal.md` with the web-development skill to plan this portal change; inspect the project before editing.”
 - “Use `queues/00-router.md` to route this task to the smallest relevant module.”
+- “Use the Apple Music Artist Wordmark skill and `queues/apple-music-artist-wordmark.md` to prepare a compliant transparent artist logo.”
 
 A **skill** is reusable agent guidance; a **queue prompt** is a copy-ready recipe for a particular task. Prompt files under `queues/` are Markdown documents, not skill-import directories. The router or skill does not grant connector access, credentials, or permission to take actions.
 
@@ -77,6 +79,7 @@ Or download the repository archive: <https://github.com/remRADAR/radar-vibe-queu
 | Authorized product study | [`queues/authorized-product-study.md`](queues/authorized-product-study.md) | [`skills/authorized-product-study`](skills/authorized-product-study) |
 | Cross-agent continuation / handoff | [`queues/agent-continuation.md`](queues/agent-continuation.md) | [`skills/agent-continuation`](skills/agent-continuation) |
 | RADARMusic release portal build | [`queues/radar-release-portal.md`](queues/radar-release-portal.md) | [`skills/web-development`](skills/web-development) |
+| Apple Music artist wordmark production | [`queues/apple-music-artist-wordmark.md`](queues/apple-music-artist-wordmark.md) | [`skills/apple-music-artist-wordmark`](skills/apple-music-artist-wordmark) |
 
 ## Troubleshooting “repository or path not found”
 
