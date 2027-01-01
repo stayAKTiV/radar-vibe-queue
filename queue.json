@@ -1,7 +1,7 @@
 {
   "name": "RADAR VIBE QUEUE",
-  "version": "1.6.0",
-  "description": "Portable prompt queue with 16 focused workflows and 15 importable skills for RADAR social intelligence, agent handoffs, AI builders, engineering, finance research, and authorized product study.",
+  "version": "1.6.1",
+  "description": "Portable prompt queue with 16 focused workflows and 16 importable skills for RADAR social intelligence, agent handoffs, AI builders, engineering, finance research, and authorized product study.",
   "entrypoint": "SKILL.md",
   "router": "queues/00-router.md",
   "root_skill": "skills/frontier-router/SKILL.md",
@@ -212,7 +212,8 @@
     "skills/authorized-product-study/SKILL.md",
     "skills/agent-continuation/SKILL.md",
     "skills/immersive-image-animation/SKILL.md",
-    "skills/apple-music-artist-wordmark/SKILL.md"
+    "skills/apple-music-artist-wordmark/SKILL.md",
+    "skills/faithful-logo-animation/SKILL.md"
   ],
   "portability": {
     "format": "Markdown + YAML frontmatter + JSON",
