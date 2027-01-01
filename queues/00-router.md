@@ -18,3 +18,5 @@ Use this prompt to route a new task into the smallest useful queue module(s).
 - Daily brief, moderation, community, collaborations, trends, and growth modes → `radarmeta-intelligence-modes.md`.
 - RADARMusic artist release landing portal → `radar-release-portal.md` (support with the web-development skill).
 - Genuine cross-agent/session implementation handoff → `agent-continuation.md` (do not create a ledger for ordinary single-agent work).
+
+- Apple Music Artist Logo / transparent artist-name wordmark → `apple-music-artist-wordmark.md` with `skills/apple-music-artist-wordmark/SKILL.md`.
