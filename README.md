@@ -1,6 +1,6 @@
 # RADAR VIBE QUEUE
 
-A public, platform-neutral prompt queue for RADAR social intelligence, agent architecture, software engineering, debugging, market research, and product study. The repository contains **14 importable skills**, **15 focused queue prompts**, and the shared routing and safety instructions.
+A public, platform-neutral prompt queue for RADAR social intelligence, agent architecture, software engineering, debugging, market research, and product study. The repository contains **15 importable skills**, **15 focused queue prompts**, and the shared routing and safety instructions.
 
 - Repository: <https://github.com/remRADAR/radar-vibe-queue>
 - Default branch: `main`
@@ -20,6 +20,7 @@ Use the GitHub skill-import workflow and enter the repository and **path relativ
 | Add deep project reconnaissance and architecture intelligence | `remRADAR/radar-vibe-queue` | `skills/project-core-intelligence` |
 | Add web development | `remRADAR/radar-vibe-queue` | `skills/web-development` |
 | Add immersive image animation | `remRADAR/radar-vibe-queue` | `skills/immersive-image-animation` |
+| Add faithful logo animation (After Effects, preserve artwork) | `remRADAR/radar-vibe-queue` | `skills/faithful-logo-animation` |
 | Add Lovable / vibecode | `remRADAR/radar-vibe-queue` | `skills/lovable-vibecode` |
 | Add debugging / incident response | `remRADAR/radar-vibe-queue` | `skills/debug-incident` |
 | Add market intelligence | `remRADAR/radar-vibe-queue` | `skills/market-intelligence` |
