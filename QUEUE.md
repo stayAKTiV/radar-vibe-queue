@@ -26,3 +26,7 @@ The queue is a **router**, not a requirement to run every prompt in sequence.
 - **UNKNOWN / NOT VERIFIED:** unavailable or insufficiently tested.
 - **RECOMMENDATION:** proposed next step, not performed.
 - **ACTION COMPLETED:** only a confirmed action within the user's authorization.
+
+## Specialist route: Apple Music Artist Wordmark
+
+For Apple Music for Artists transparent typographic artist-logo production, use `queues/apple-music-artist-wordmark.md` with `skills/apple-music-artist-wordmark/SKILL.md`. Confirm the Artist Logo upload destination (not Artist Image), consult Apple's current official rules and template, and verify the transparent 3000 × 1200 PNG before delivery.
